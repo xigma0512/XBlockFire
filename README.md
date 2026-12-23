@@ -11,15 +11,20 @@
   <p align="center">
     一款基於 Minecraft Bedrock Edition 所打造的第一人稱射擊（FPS）遊戲。
     <br />
-    <a href="https://github.com/xigma0512/XBlockFire/issues/new?labels=bug&template=bug-report---.md">回報錯誤</a>
-    &middot;
-    <a href="https://github.com/xigma0512/XBlockFire/issues/new?labels=enhancement&template=feature-request---.md">功能請求</a>
+    <a href="https://github.com/xigma0512/XBlockFire-LeviLamina">前往新版 XBlockFire-LeviLamina</a>
     <br />
     <a href="/.github/README.en.md">Readme English Version</a>
   </p>
 </div>
 
 
+
+> [!WARNING]
+> **這個版本已停止維護，請改用新版 [XBlockFire-LeviLamina](https://github.com/xigma0512/XBlockFire-LeviLamina)。**
+>
+> * 這裡是舊的附加包（Script API）版本，不會再更新，也不再處理問題回報與功能請求。新版的問題請到[新版的 Issue](https://github.com/xigma0512/XBlockFire-LeviLamina/issues/new) 頁面回報。
+> * 原本的音效取自其他遊戲，沒有再散布的授權，已全部移除，因此這個版本沒有自訂音效。
+> * 以下是停止維護前的說明，只供參考，部分內容與程式不符。
 
 ## 簡介
 
@@ -135,7 +140,7 @@
 
 ## 授權
 
-本專案採用 Apache-2.0 授權條款。更多資訊請參閱 [LICENSE](https://github.com/xigma0512/XBlockFire/blob/master/LICENSE)。
+本專案的程式碼採用 Apache-2.0 授權條款，請參閱 [LICENSE](https://github.com/xigma0512/XBlockFire/blob/master/LICENSE)。這項授權不適用於槍械模型，模型的作者與授權列在 [Licenses.md](resource_packs/xblockfire/Licenses.md)。
 
 
 

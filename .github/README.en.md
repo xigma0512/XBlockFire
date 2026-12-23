@@ -11,15 +11,20 @@
   <p align="center">
     A First-Person Shooter (FPS) game built on Minecraft Bedrock Edition.
     <br />
-    <a href="https://github.com/xigma0512/XBlockFire/issues/new?labels=bug&template=bug-report---.md">Report Bug</a>
-    &middot;
-    <a href="https://github.com/xigma0512/XBlockFire/issues/new?labels=enhancement&template=feature-request---.md">Request Feature</a>
+    <a href="https://github.com/xigma0512/XBlockFire-LeviLamina">Go to the new version, XBlockFire-LeviLamina</a>
     <br />
     <a href="../README.md">中文版說明文件</a>
   </p>
 </div>
 
 
+
+> [!WARNING]
+> **This version is no longer maintained. Please use the new version, [XBlockFire-LeviLamina](https://github.com/xigma0512/XBlockFire-LeviLamina).**
+>
+> * This is the old add-on (Script API) version. It gets no more updates, and bug reports and feature requests are no longer handled. For problems with the new version, open an [issue there](https://github.com/xigma0512/XBlockFire-LeviLamina/issues/new).
+> * The original sounds came from other games and may not be redistributed. All of them have been removed, so this version has no custom sounds.
+> * The text below was written before maintenance ended. It is kept for reference only, and parts of it do not match the code.
 
 ## Introduction
 
@@ -137,7 +142,7 @@ We are committed to continuously improving XBlockFire. Here are some of the feat
 
 ## License
 
-This project is licensed under the Apache-2.0 License. See the [LICENSE](https://github.com/xigma0512/XBlockFire/blob/master/LICENSE) file for more details.
+The code of this project is licensed under the Apache-2.0 License, see the [LICENSE](https://github.com/xigma0512/XBlockFire/blob/master/LICENSE) file. This license does not cover the gun models; their authors and licenses are listed in [Licenses.md](../resource_packs/xblockfire/Licenses.md).
 
 
 
